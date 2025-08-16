@@ -57,4 +57,28 @@ class UserController extends Controller
             User::store($user);
         }
     }
+
+    public function departments() {
+        echo "departments";
+    }
+
+    public function add_department() {
+        echo "add department";
+    }
+
+    public function edit_department() {
+        echo "edit department";
+    }
+
+    public function users() {
+        echo "users";
+    }
+
+    public function add_user() {
+        echo "add user";
+    }
+
+    public function edit_user() {
+        echo "edit user";
+    }
 }
